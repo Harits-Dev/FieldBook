@@ -1,0 +1,6 @@
+{
+  "name": "FieldBook — Sistem Booking Lapangan",
+  "description": "Sistem manajemen dan booking lapangan olahraga modern dengan fitur CRUD jadwal, slot matrix visual, export laporan Excel (.xlsx), autentikasi JWT, dan arsitektur PostgreSQL Neon DB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
